@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpDue - App Support</title>
+    <style>
+        /* Cyber Minimal Design System */
+        :root {
+            --primary-color: #6200EE; /* UpDue 的標誌性紫色 */
+            --text-color: #1A1A1A;
+            --text-secondary: #666666;
+            --bg-color: #F5F5F7;
+            --card-bg: #FFFFFF;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .app-icon {
+            width: 96px;
+            height: 96px;
+            background: linear-gradient(135deg, #6200EE, #9C4DFF); /* 暫時用紫色漸層代替圖示 */
+            border-radius: 22px;
+            margin: 0 auto 24px;
+            box-shadow: 0 8px 16px rgba(98, 0, 238, 0.2);
+            /* 如果有真實圖片，請取消下面這行註解並換上圖片 */
+            /* background-image: url('YOUR_ICON_URL.png'); background-size: cover; */
+        }
+
+        h1 {
+            font-size: 28px;
+            margin: 0 0 10px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        p {
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 32px;
+            font-size: 15px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 16px 0;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: transform 0.1s, opacity 0.2s;
+            margin-bottom: 16px;
+            box-sizing: border-box;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        .secondary-link {
+            display: inline-block;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 14px;
+            margin-top: 12px;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+
+        .secondary-link:hover {
+            color: var(--primary-color);
+            border-bottom-color: var(--primary-color);
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="app-icon"></div>
+        
+        <h1>UpDue Support</h1>
+        
+        <p>
+            Need help with your subscriptions? <br>
+            Having trouble with the widget? <br>
+            We're here to help you get back on track.
+        </p>
+
+        <a href="mailto:support@lowcodeboy.com?subject=UpDue Support Request" class="btn">
+            Contact Support
+        </a>
+
+        <div>
+            <a href="privacy.html" class="secondary-link">Privacy Policy</a>
+            <span style="color:#ccc; margin:0 8px;">|</span>
+            <a href="#" class="secondary-link">Terms of Service</a>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 LowCodeBoy. All rights reserved.
+        </div>
+    </div>
+
+</body>
+</html>
